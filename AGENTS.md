@@ -11,7 +11,7 @@
 - Design git 仲裁視覺與互動
 - 本 repo 仲裁資料與邏輯
 - Impl git 承載產品實作
-- 配對以 `decision_framework_router` 的註冊表為準
+- 配對以 `product-scope` 的註冊表為準
 
 ---
 
@@ -21,16 +21,16 @@
   - 承載容器與關聯
   - 承載欄位與權限
   - 承載日曆資料結構
-  - 套用 `spec_writer` Model 政策
+  - 套用 `code-spec` Model 政策
 - `no2_screens/`
   - 承載清單與看板
   - 承載開發順序畫面
-  - 套用 `spec_writer` Screen 政策
+  - 套用 `code-spec` Screen 政策
 - `no3_logics/`
   - 承載禁環檢查
   - 承載彙總與編號
   - 承載狀態流程
-  - 套用 `spec_writer` Logic 政策
+  - 套用 `code-spec` Logic 政策
 
 ---
 
@@ -45,9 +45,9 @@
 
 ## 原生工作規則
 
-- 任何改動先使用 `decision_framework_router`
-- 所有 Spec 改動使用 `spec_writer`
-- Markdown 改動使用 `universal_writing_linter`
+- 任何改動先使用 `product-scope`
+- 所有 Spec 改動使用 `code-spec`
+- Markdown 改動使用 `doc-markdown`
 - 行為變動要檢查 Impl
 - 視覺狀態變動要檢查 Design
 - 跨層 branch 名稱必須一致
