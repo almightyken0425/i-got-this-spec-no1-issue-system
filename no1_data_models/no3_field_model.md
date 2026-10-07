@@ -30,7 +30,7 @@
   - `companyId`: String, UUID/GUID - Foreign Key to Companies, Not Null, Index, 租戶鍵
   - `issueId`: String, UUID/GUID - Foreign Key to Issues, Not Null, 與 `fieldName` 組成複合 Primary Key
   - `fieldName`: String - Foreign Key to FieldDefs, Not Null, 對應欄位定義，形狀須為單值
-  - `value`: Object - Not Null, JSON, 值格放一個值；無值的欄位不存列
+  - `value`: Object - Not Null, JSON, 值格放一個值。JSON null 表示可彙總欄位的空值且保留模式，其餘無值欄位不存列
   - `rollupMode`: String | Null - Nullable, 彙總模式，值域 auto、manual，僅可彙總欄位使用
 
 ### 工單欄位多筆記錄 IssueFieldRecords
