@@ -11,7 +11,7 @@
 - Design git 仲裁視覺與互動
 - 本 repo 仲裁資料與邏輯
 - Impl git 承載產品實作
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 

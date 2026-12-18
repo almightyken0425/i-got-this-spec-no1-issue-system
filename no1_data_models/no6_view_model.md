@@ -11,7 +11,7 @@
   - `ownerId`: String - Foreign Key to Accounts, Not Null, Index, 擁有者帳號；一個帳號可建立多張檢視
   - `viewType`: String - Not Null, 檢視形態，名稱由使用者自訂、系統不解讀語意，如開發順序表、看板、燃盡圖
   - `sourceMgmtIds`: Object - Not Null, JSON, 資料來源 Mgmt 識別清單，儲存形態恆為展開後清單
-  - `filterConfig`: Object | Null - Nullable, JSON, 篩選條件
+  - `filterConfig`: Object | Null - Nullable, JSON, `conditions` 列出篩選條件。每項以 `fieldName` 指定欄位、`operator` 指定運算子、`value` 指定比對值。運算子只支援 `equals`。
   - `displayLevel`: Number - Not Null, 顯示層級，由工單母子結構起算
   - `columnConfig`: Object | Null - Nullable, JSON, 欄位顯示設定；記錄顯示哪幾欄、欄的先後與欄寬；清單表格依賴此項
   - `calendarName`: String | Null - Nullable, 工作日曆選用，以名稱指向定義區的日曆定義；Null 代表跟隨帳號的預設日曆
